@@ -1,6 +1,6 @@
 {
   "tournament": "wm2027",
-  "updated": "2026-12-14T23:45:00Z",
+  "updated": "2026-12-15T16:50:00Z",
   "res": {
     "r1-1": {
       "s": [
@@ -229,6 +229,31 @@
         0
       ],
       "note": "Bisher nur eine Quelle (Sky Sports). Smith: Average 105,98, sieben 180er, höchstes Finish 167."
+    },
+    "r1-25": {
+      "s": [
+        3,
+        1
+      ]
+    },
+    "r1-26": {
+      "s": [
+        3,
+        0
+      ]
+    },
+    "r1-27": {
+      "s": [
+        3,
+        0
+      ]
+    },
+    "r1-28": {
+      "s": [
+        3,
+        2
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com), Averages noch nicht verfügbar."
     }
   },
   "live": {},
