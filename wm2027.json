@@ -1,6 +1,6 @@
 {
   "tournament": "wm2027",
-  "updated": "2026-12-18T16:50:00Z",
+  "updated": "2026-12-18T23:50:00Z",
   "res": {
     "r1-1": {
       "s": [
@@ -463,8 +463,7 @@
       "a": [
         91.94,
         88.25
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r1-47": {
       "s": [
@@ -484,8 +483,7 @@
       "a": [
         88.27,
         86.1
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r1-49": {
       "s": [
@@ -495,8 +493,7 @@
       "a": [
         91.28,
         90.99
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r1-50": {
       "s": [
@@ -506,8 +503,7 @@
       "a": [
         89.49,
         81.87
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r1-51": {
       "s": [
@@ -517,6 +513,59 @@
       "a": [
         89,
         99.17
+      ]
+    },
+    "r1-52": {
+      "s": [
+        3,
+        1
+      ],
+      "a": [
+        95.98,
+        86.41
+      ]
+    },
+    "r1-53": {
+      "s": [
+        0,
+        3
+      ],
+      "a": [
+        84.27,
+        86.8
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r1-54": {
+      "s": [
+        3,
+        1
+      ],
+      "a": [
+        94.46,
+        85.28
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r1-55": {
+      "s": [
+        3,
+        0
+      ],
+      "a": [
+        96.19,
+        93.96
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r1-56": {
+      "s": [
+        3,
+        0
+      ],
+      "a": [
+        95.53,
+        85.17
       ],
       "note": "Bisher nur eine Quelle (dartsnews.com)."
     }
