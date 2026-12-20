@@ -1,6 +1,6 @@
 {
   "tournament": "wm2027",
-  "updated": "2026-12-20T16:50:00Z",
+  "updated": "2026-12-20T23:50:00Z",
   "res": {
     "r1-1": {
       "s": [
@@ -654,8 +654,7 @@
       "a": [
         88.08,
         88.76
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r2-14": {
       "s": [
@@ -665,8 +664,7 @@
       "a": [
         92.6,
         90.11
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r2-6": {
       "s": [
@@ -676,8 +674,7 @@
       "a": [
         99.12,
         91.79
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r2-2": {
       "s": [
@@ -687,8 +684,46 @@
       "a": [
         96.34,
         93.85
+      ]
+    },
+    "r2-4": {
+      "s": [
+        3,
+        1
       ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      "a": [
+        100.3,
+        94.03
+      ]
+    },
+    "r2-5": {
+      "s": [
+        3,
+        2
+      ],
+      "a": [
+        97.88,
+        89.59
+      ],
+      "note": "Averages laut dartsnews.com; Sky Sports nennt für Clemens 82."
+    },
+    "r2-1": {
+      "s": [
+        3,
+        0
+      ],
+      "a": [
+        96.09,
+        87.84
+      ],
+      "note": "Averages laut dartsnews.com; Sky Sports nennt für Littler 86."
+    },
+    "r2-12": {
+      "s": [
+        3,
+        0
+      ],
+      "note": "Bisher nur eine Quelle (Sky Sports), Averages noch nicht verfügbar."
     }
   },
   "live": {},
@@ -723,6 +758,38 @@
     },
     "r2-12": {
       "t": "2026-12-20T19:00:00Z",
+      "slot": 4
+    },
+    "r2-10": {
+      "t": "2026-12-21T12:30:00Z",
+      "slot": 1
+    },
+    "r2-16": {
+      "t": "2026-12-21T12:30:00Z",
+      "slot": 2
+    },
+    "r2-11": {
+      "t": "2026-12-21T12:30:00Z",
+      "slot": 3
+    },
+    "r2-8": {
+      "t": "2026-12-21T12:30:00Z",
+      "slot": 4
+    },
+    "r2-15": {
+      "t": "2026-12-21T19:00:00Z",
+      "slot": 1
+    },
+    "r2-13": {
+      "t": "2026-12-21T19:00:00Z",
+      "slot": 2
+    },
+    "r2-9": {
+      "t": "2026-12-21T19:00:00Z",
+      "slot": 3
+    },
+    "r2-7": {
+      "t": "2026-12-21T19:00:00Z",
       "slot": 4
     }
   }
