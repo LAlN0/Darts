@@ -1,6 +1,6 @@
 {
   "tournament": "wm2027",
-  "updated": "2026-12-21T16:50:00Z",
+  "updated": "2026-12-21T23:50:00Z",
   "res": {
     "r1-1": {
       "s": [
@@ -733,8 +733,7 @@
       "a": [
         95.21,
         95.48
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r2-16": {
       "s": [
@@ -744,8 +743,7 @@
       "a": [
         93.76,
         84.28
-      ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      ]
     },
     "r2-11": {
       "s": [
@@ -755,8 +753,58 @@
       "a": [
         94.95,
         94.38
+      ]
+    },
+    "r2-8": {
+      "s": [
+        3,
+        0
       ],
-      "note": "Bisher nur eine Quelle (dartsnews.com)."
+      "a": [
+        98.36,
+        88.47
+      ]
+    },
+    "r2-15": {
+      "s": [
+        3,
+        0
+      ],
+      "a": [
+        94.88,
+        94.88
+      ],
+      "note": "Laut dartsnews.com identische Averages (94.88), noch unbestätigt."
+    },
+    "r2-13": {
+      "s": [
+        2,
+        3
+      ],
+      "a": [
+        96.13,
+        96.0
+      ]
+    },
+    "r2-9": {
+      "s": [
+        3,
+        0
+      ],
+      "a": [
+        98.58,
+        90.79
+      ]
+    },
+    "r2-7": {
+      "s": [
+        1,
+        3
+      ],
+      "a": [
+        97.09,
+        90.96
+      ]
     }
   },
   "live": {},
