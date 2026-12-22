@@ -1,6 +1,6 @@
 {
   "tournament": "wm2027",
-  "updated": "2026-12-21T23:50:00Z",
+  "updated": "2026-12-22T16:50:00Z",
   "res": {
     "r1-1": {
       "s": [
@@ -805,6 +805,28 @@
         97.09,
         90.96
       ]
+    },
+    "r2-18": {
+      "s": [
+        3,
+        2
+      ],
+      "a": [
+        96.4,
+        96.33
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r2-22": {
+      "s": [
+        3,
+        2
+      ],
+      "a": [
+        88.24,
+        86.58
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
     }
   },
   "live": {},
