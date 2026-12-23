@@ -1,6 +1,6 @@
 {
   "tournament": "wm2027",
-  "updated": "2026-12-22T23:50:00Z",
+  "updated": "2026-12-23T16:50:00Z",
   "res": {
     "r1-1": {
       "s": [
@@ -882,6 +882,39 @@
         1
       ],
       "note": "Bisher nur eine Quelle (dartsplanet.tv). Average Ross Smith 102.00, Owen noch unbekannt."
+    },
+    "r2-26": {
+      "s": [
+        3,
+        1
+      ],
+      "a": [
+        92.99,
+        88.75
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r2-30": {
+      "s": [
+        3,
+        0
+      ],
+      "a": [
+        88.82,
+        78.84
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r2-25": {
+      "s": [
+        2,
+        3
+      ],
+      "a": [
+        88.7,
+        89.35
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
     }
   },
   "live": {},
