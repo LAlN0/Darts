@@ -1,6 +1,6 @@
 {
   "tournament": "wm2027",
-  "updated": "2026-12-26T16:50:00Z",
+  "updated": "2026-12-27T16:50:00Z",
   "res": {
     "r1-1": {
       "s": [
@@ -959,6 +959,39 @@
         3
       ],
       "note": "Average Chisnall 94.96, Heta noch unbekannt."
+    },
+    "r3-6": {
+      "s": [
+        2,
+        4
+      ],
+      "a": [
+        88.79,
+        93.58
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r3-2": {
+      "s": [
+        4,
+        1
+      ],
+      "a": [
+        97.34,
+        96.56
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
+    },
+    "r3-4": {
+      "s": [
+        0,
+        4
+      ],
+      "a": [
+        100.98,
+        102.18
+      ],
+      "note": "Bisher nur eine Quelle (dartsnews.com)."
     }
   },
   "live": {},
